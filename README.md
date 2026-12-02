@@ -12,7 +12,7 @@ A C++ console simulation for managing lab robots, sensors, missions, and manual 
 
 In a Linux or WSL terminal, open this folder and run:
 
-    g++ -std=c++11 *.cpp -o robotics_lab.exe
+    g++ *.cpp -o robotics_lab.exe
     ./robotics_lab.exe
 
 The app creates its files in the folder you run it from. For an empty lab, use **6. Load sample records** to add Scout, Carrier, and three missions. A separate sample file, **sample_lab_data.txt**, also contains three example sensor readings. To try file loading immediately, copy the sample to **lab_data.txt** in a fresh test folder before running the program.
