@@ -155,8 +155,8 @@ These are proposed research directions, not implemented features.
 
 ## Project materials and portfolio links
 
-- [Technical presentation (PowerPoint)](Presentation/MARS_Presentation.pptx)
-- [Research poster (PowerPoint)](Presentation/MARS_Research_Poster.pptx)
+- [Technical presentation (PowerPoint)](Presentation/MARS_Presentation.pdf)
+- [Research poster (PowerPoint)](Presentation/MARS_Research_Poster.pdf)
 - [Technical presentation narration](scripts/Technical_Presentation_Script.docx)
 - [Demo and poster narration](scripts/Demo_and_Poster_Script.docx)
 - YouTube video 1 — Technical presentation and UML: **ADD URL**
