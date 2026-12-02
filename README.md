@@ -159,10 +159,10 @@ These are proposed research directions, not implemented features.
 - [Research poster (PowerPoint)](Presentation/MARS_Research_Poster.pdf)
 - [Technical presentation narration](scripts/Technical_Presentation_Script.docx)
 - [Demo and poster narration](scripts/Demo_and_Poster_Script.docx)
-- YouTube video 1 — Technical presentation and UML: **ADD URL**
-- YouTube video 2 — Live demonstration and poster: **ADD URL**
-- LinkedIn post 1 — Technical presentation: **ADD URL**
-- LinkedIn post 2 — Demonstration and poster: **ADD URL**
+- YouTube video 1 — Technical presentation and UML: **[https://youtu.be/TP72VPrew_k]**
+- YouTube video 2 — Live demonstration and poster: **[https://youtu.be/iB5_CsZltZU]**
+- LinkedIn post 1 — Technical presentation: **[https://www.linkedin.com/posts/patel-akash-51a395208_cpp-datastructures-algorithms-share-7533741345337831424-amUX/?utm_source=share&utm_medium=member_desktop&rcm=ACoAADS84aYB4gqMkxKBoN4DtiRjbRRovxbcl-w]**
+- LinkedIn post 2 — Demonstration and poster: **[https://www.linkedin.com/posts/patel-akash-51a395208_cpp-robotics-datastructures-share-7533742385223368704-jzBj/?utm_source=share&utm_medium=member_desktop&rcm=ACoAADS84aYB4gqMkxKBoN4DtiRjbRRovxbcl-w]**
 
 ## Acknowledgment
 
