@@ -1,0 +1,36 @@
+Performance benchmark | 2026-11-24 21:26:33 UTC
+Each row times one call per sample record. The lab uses synthetic robots and deliveries.
+Records   Operation                   Total ms    Average time per action (microseconds)  Interpretation
+100       Add robot                      0.071                                     0.710  Hash insert: average O(1) per call.
+100       Find robot by ID               0.010                                     0.100  Hash lookup: average O(1) per call.
+100       Schedule mission               0.125                                     1.253  Hash insert/lookup plus O(1) queue append.
+100       Run next delivery              0.036                                     0.365  Hash lookup plus O(1) removal from the queue front.
+1000      Add robot                      0.840                                     0.840  Hash insert: average O(1) per call.
+1000      Find robot by ID               0.095                                     0.095  Hash lookup: average O(1) per call.
+1000      Schedule mission               0.986                                     0.986  Hash insert/lookup plus O(1) queue append.
+1000      Run next delivery              1.065                                     1.065  Hash lookup plus O(1) removal from the queue front.
+5000      Add robot                      4.008                                     0.802  Hash insert: average O(1) per call.
+5000      Find robot by ID               0.492                                     0.098  Hash lookup: average O(1) per call.
+5000      Schedule mission               7.651                                     1.530  Hash insert/lookup plus O(1) queue append.
+5000      Run next delivery              2.270                                     0.454  Hash lookup plus O(1) removal from the queue front.
+Total ms is the time for the whole batch in milliseconds.
+These sample deliveries use no sensors or manual move history. Times vary by machine and run.
+
+Performance benchmark | 2026-12-01 21:03:03 UTC
+Each row times one call per sample record. The lab uses synthetic robots and deliveries.
+Records   Operation                   Total ms    Average time per action (microseconds)  Interpretation
+100       Add robot                      0.070                                     0.695  Hash insert: average O(1) per call.
+100       Find robot by ID               0.007                                     0.074  Hash lookup: average O(1) per call.
+100       Schedule mission               0.238                                     2.378  Hash insert/lookup plus O(1) queue append.
+100       Run next delivery              0.056                                     0.559  Hash lookup plus O(1) removal from the queue front.
+1000      Add robot                      0.539                                     0.539  Hash insert: average O(1) per call.
+1000      Find robot by ID               0.071                                     0.071  Hash lookup: average O(1) per call.
+1000      Schedule mission               0.730                                     0.730  Hash insert/lookup plus O(1) queue append.
+1000      Run next delivery              0.348                                     0.348  Hash lookup plus O(1) removal from the queue front.
+5000      Add robot                      2.685                                     0.537  Hash insert: average O(1) per call.
+5000      Find robot by ID               2.229                                     0.446  Hash lookup: average O(1) per call.
+5000      Schedule mission               9.416                                     1.883  Hash insert/lookup plus O(1) queue append.
+5000      Run next delivery              1.995                                     0.399  Hash lookup plus O(1) removal from the queue front.
+Total ms is the time for the whole batch in milliseconds.
+These sample deliveries use no sensors or manual move history. Times vary by machine and run.
+
