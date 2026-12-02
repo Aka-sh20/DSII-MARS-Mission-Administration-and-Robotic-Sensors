@@ -140,8 +140,6 @@ Recorded results from November 24, 2026: each cell is total milliseconds / avera
 | Schedule mission | 0.125 / 1.253 | 0.986 / 0.986 | 7.651 / 1.530 |
 | Run delivery | 0.036 / 0.365 | 1.065 / 1.065 | 2.270 / 0.454 |
 
-[Original performance log](performance_log.txt) · [Historical test results](TEST_RESULTS.md) · [Packaging verification](VERIFICATION.md)
-
 ## Assumptions and limitations
 
 MARS is a console simulation, not physical robot control. Coordinates are simulated, distance is measured from (0, 0), and delivery consumes ten battery percentage points. Survey requires an attached sensor; delivery requires sufficient battery. The queue is FIFO, not an optimized route scheduler. All example data are synthetic. Benchmark results are machine-dependent and do not cover sensor-heavy survey workloads.
