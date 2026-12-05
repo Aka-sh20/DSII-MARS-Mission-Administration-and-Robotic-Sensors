@@ -106,6 +106,7 @@ All submenus use 0 to return.
 Encapsulation, const correctness, virtual functions, composition and deep copying are used throughout the design. Robot supports default, parameterized and copy construction. The linked list and lab implement copy assignment and cleanup for owned records. Output operators format Robot and SensorReading; Mission equality compares IDs. Template definitions live in `.tpp` files included by their matching headers.
 
 ### System architecture
+[Organizational UML (PDF)](UML/MARS_Organizational_UMLpdf)
 
 [System Architecture UML (PDF)](UML/MARS_System_Architecture_UML.pdf)
 
