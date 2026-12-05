@@ -1,0 +1,55 @@
+ROBOTICS_LAB 1
+ROBOT
+R101
+Scout
+3 4 85
+SENSOR
+R101
+S101
+Distance
+SENSOR
+R101
+S102
+Location
+SENSOR
+R101
+S103
+Battery
+ROBOT
+R102
+Carrier
+0 0 70
+MISSION
+M101
+R101
+Survey
+Scheduled
+6 8
+MISSION
+M103
+R101
+Survey
+Scheduled
+7 7
+MISSION
+M102
+R101
+Delivery
+Scheduled
+9 12
+READING
+R101
+S101
+Distance
+5 0
+READING
+R101
+S102
+Location
+3 4
+READING
+R101
+S103
+Battery
+85 0
+END
