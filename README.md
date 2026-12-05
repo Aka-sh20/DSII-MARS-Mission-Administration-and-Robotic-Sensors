@@ -109,7 +109,7 @@ Encapsulation, const correctness, virtual functions, composition and deep copyin
 
 [System Architecture UML (PDF)](UML/MARS_System_Architecture_UML.pdf)
 
-[Class UML (PDF)](UMLs/MARS_Class_UML.pdf)
+[Class UML (PDF)](UML/MARS_Class_UML.pdf)
 
 ## Example workflow
 
