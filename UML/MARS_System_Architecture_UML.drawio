@@ -1,0 +1,368 @@
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram id="mars-system-architecture" name="System Architecture UML">
+    <mxGraphModel dx="1213" dy="775" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1220" pageHeight="770" background="#F4F8FC" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="connection-1" edge="1" parent="1" source="startup" style="noEdgeStyle=1;rounded=0;startArrow=none;endArrow=open;endFill=0;endSize=11;dashed=1;dashPattern=4 2.4;strokeColor=#617891;strokeWidth=1.25;exitX=1;exitY=0.5431;exitPerimeter=0;entryX=0;entryY=0.5431;entryPerimeter=0;fontFamily=Times New Roman;" target="menu">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="connection-2" edge="1" parent="1" source="menu" style="noEdgeStyle=1;rounded=0;startArrow=none;endArrow=open;endFill=0;endSize=11;dashed=1;dashPattern=4 2.4;strokeColor=#617891;strokeWidth=1.25;exitX=0.0817;exitY=1;exitPerimeter=0;entryX=1;entryY=0.4307;entryPerimeter=0;fontFamily=Times New Roman;" target="persistence">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="414" y="259" />
+              <mxPoint x="352" y="259" />
+              <mxPoint x="352" y="338" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="connection-3" edge="1" parent="1" source="menu" style="noEdgeStyle=1;rounded=0;startArrow=none;endArrow=open;endFill=0;endSize=11;dashed=1;dashPattern=4 2.4;strokeColor=#617891;strokeWidth=1.25;exitX=0.5837;exitY=1;exitPerimeter=0;entryX=0.5837;entryY=0;entryPerimeter=0;fontFamily=Times New Roman;" target="controller">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="connection-4" edge="1" parent="1" source="menu" style="noEdgeStyle=1;rounded=0;startArrow=none;endArrow=open;endFill=0;endSize=11;dashed=1;dashPattern=4 2.4;strokeColor=#617891;strokeWidth=1.25;exitX=1;exitY=0.7241;exitPerimeter=0;entryX=0;entryY=0.5086;entryPerimeter=0;fontFamily=Times New Roman;" target="performance">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="706" y="205" />
+              <mxPoint x="706" y="180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="connection-5" edge="1" parent="1" source="startup" style="noEdgeStyle=1;rounded=0;startArrow=none;endArrow=open;endFill=0;endSize=11;dashed=1;dashPattern=4 2.4;strokeColor=#617891;strokeWidth=1.25;exitX=0.4357;exitY=1;exitPerimeter=0;entryX=0.407;entryY=0;entryPerimeter=0;fontFamily=Times New Roman;" target="persistence">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="connection-6" edge="1" parent="1" source="persistence" style="noEdgeStyle=1;rounded=0;startArrow=none;endArrow=open;endFill=0;endSize=11;dashed=1;dashPattern=4 2.4;strokeColor=#617891;strokeWidth=1.25;exitX=1;exitY=0.7591;exitPerimeter=0;entryX=0;entryY=0.8966;entryPerimeter=0;fontFamily=Times New Roman;" target="controller">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="connection-7" edge="1" parent="1" source="performance" style="noEdgeStyle=1;rounded=0;startArrow=none;endArrow=open;endFill=0;endSize=11;dashed=1;dashPattern=4 2.4;strokeColor=#617891;strokeWidth=1.25;exitX=0.3168;exitY=1;exitPerimeter=0;entryX=1;entryY=0.5172;entryPerimeter=0;fontFamily=Times New Roman;" target="controller">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="914" y="339" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="connection-8" edge="1" parent="1" source="persistence" style="noEdgeStyle=1;rounded=0;startArrow=none;endArrow=open;endFill=0;endSize=11;dashed=1;dashPattern=4 2.4;strokeColor=#617891;strokeWidth=1.25;exitX=0.407;exitY=1;exitPerimeter=0;entryX=0.5024;entryY=0;entryPerimeter=0;fontFamily=Times New Roman;" target="data-file">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="connection-9" edge="1" parent="1" source="persistence" style="noEdgeStyle=1;rounded=0;startArrow=none;endArrow=open;endFill=0;endSize=11;dashed=1;dashPattern=4 2.4;strokeColor=#617891;strokeWidth=1.25;exitX=0.8721;exitY=1;exitPerimeter=0;entryX=1;entryY=0.4045;entryPerimeter=0;fontFamily=Times New Roman;" target="backup-file">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="270" y="628" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="connection-10" edge="1" parent="1" source="controller" style="noEdgeStyle=1;rounded=0;startArrow=none;endArrow=open;endFill=0;endSize=11;dashed=1;dashPattern=4 2.4;strokeColor=#617891;strokeWidth=1.25;exitX=0.5837;exitY=1;exitPerimeter=0;entryX=0.5837;entryY=0;entryPerimeter=0;fontFamily=Times New Roman;" target="domain-objects">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="connection-11" edge="1" parent="1" source="controller" style="noEdgeStyle=1;rounded=0;startArrow=none;endArrow=open;endFill=0;endSize=11;dashed=1;dashPattern=4 2.4;strokeColor=#617891;strokeWidth=1.25;exitX=1;exitY=0.8534;exitPerimeter=0;entryX=0.2644;entryY=0;entryPerimeter=0;fontFamily=Times New Roman;" target="data-structures">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="730" y="378" />
+              <mxPoint x="730" y="432" />
+              <mxPoint x="894" y="432" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="connection-12" edge="1" parent="1" source="performance" style="noEdgeStyle=1;rounded=0;startArrow=none;endArrow=open;endFill=0;endSize=11;dashed=1;dashPattern=4 2.4;strokeColor=#617891;strokeWidth=1.25;exitX=0.6204;exitY=1;exitPerimeter=0;entryX=0.2677;entryY=0;entryPerimeter=0;fontFamily=Times New Roman;" target="log-file">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="startup" parent="1" style="group;connectable=1;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="116" width="241" x="45" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="startup-body" parent="startup" style="rounded=1;absoluteArcSize=1;arcSize=16;strokeColor=#C7D6E3;fillColor=#FFFFFF;strokeWidth=1.25;connectable=0;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="116" width="241" as="geometry" />
+        </mxCell>
+        <mxCell id="startup-header" parent="startup" style="rounded=1;absoluteArcSize=1;arcSize=14;strokeColor=none;fillColor=#E8F1FF;strokeWidth=0;connectable=0;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="48" width="239" x="1" y="1" as="geometry" />
+        </mxCell>
+        <mxCell id="text-5" parent="startup" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=9;fontStyle=0;fontColor=#225BA1;strokeColor=none;fillColor=none;connectable=0;" value="«component»" vertex="1">
+          <mxGeometry height="10.8" width="68.938" x="14" y="8.45" as="geometry" />
+        </mxCell>
+        <mxCell id="text-6" parent="startup" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=15;fontStyle=1;fontColor=#10243B;strokeColor=none;fillColor=none;connectable=0;" value="Startup and shutdown" vertex="1">
+          <mxGeometry height="18" width="196.105" x="14" y="22.75" as="geometry" />
+        </mxCell>
+        <mxCell id="text-7" parent="startup" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=10.5;fontStyle=0;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="main.cpp · main()" vertex="1">
+          <mxGeometry height="12.6" width="100.135" x="14" y="59.025" as="geometry" />
+        </mxCell>
+        <mxCell id="text-8" parent="startup" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=10.5;fontStyle=0;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="Creates RoboticsLab and Persistence." vertex="1">
+          <mxGeometry height="12.6" width="205.177" x="14" y="76.025" as="geometry" />
+        </mxCell>
+        <mxCell id="text-9" parent="startup" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=10.5;fontStyle=0;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="Loads at startup and saves on exit." vertex="1">
+          <mxGeometry height="12.6" width="192.157" x="14" y="93.025" as="geometry" />
+        </mxCell>
+        <mxCell id="menu" parent="1" style="group;connectable=1;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="116" width="257" x="393" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="menu-body" parent="menu" style="rounded=1;absoluteArcSize=1;arcSize=16;strokeColor=#C7D6E3;fillColor=#FFFFFF;strokeWidth=1.25;connectable=0;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="116" width="257" as="geometry" />
+        </mxCell>
+        <mxCell id="menu-header" parent="menu" style="rounded=1;absoluteArcSize=1;arcSize=14;strokeColor=none;fillColor=#E8F1FF;strokeWidth=0;connectable=0;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="48" width="255" x="1" y="1" as="geometry" />
+        </mxCell>
+        <mxCell id="text-10" parent="menu" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=9;fontStyle=0;fontColor=#225BA1;strokeColor=none;fillColor=none;connectable=0;" value="«component»" vertex="1">
+          <mxGeometry height="10.8" width="68.938" x="14" y="8.45" as="geometry" />
+        </mxCell>
+        <mxCell id="text-11" parent="menu" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=15;fontStyle=1;fontColor=#10243B;strokeColor=none;fillColor=none;connectable=0;" value="Console menu" vertex="1">
+          <mxGeometry height="18" width="125.92" x="14" y="22.75" as="geometry" />
+        </mxCell>
+        <mxCell id="text-12" parent="menu" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=10.5;fontStyle=0;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="Menu.cpp · runMenu(lab, files)" vertex="1">
+          <mxGeometry height="12.6" width="167.1144" x="14" y="59.025" as="geometry" />
+        </mxCell>
+        <mxCell id="text-13" parent="menu" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=10.5;fontStyle=0;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="Handles input, reports, and navigation." vertex="1">
+          <mxGeometry height="12.6" width="212.8735" x="14" y="76.025" as="geometry" />
+        </mxCell>
+        <mxCell id="text-14" parent="menu" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=10.5;fontStyle=0;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="Saved Records shows current records." vertex="1">
+          <mxGeometry height="12.6" width="208.8835" x="14" y="93.025" as="geometry" />
+        </mxCell>
+        <mxCell id="performance" parent="1" style="group;connectable=1;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="116" width="382" x="793" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="performance-body" parent="performance" style="rounded=1;absoluteArcSize=1;arcSize=16;strokeColor=#C7D6E3;fillColor=#FFFFFF;strokeWidth=1.25;connectable=0;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="116" width="382" as="geometry" />
+        </mxCell>
+        <mxCell id="performance-header" parent="performance" style="rounded=1;absoluteArcSize=1;arcSize=14;strokeColor=none;fillColor=#FBF0DE;strokeWidth=0;connectable=0;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="48" width="380" x="1" y="1" as="geometry" />
+        </mxCell>
+        <mxCell id="text-15" parent="performance" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=9;fontStyle=0;fontColor=#895518;strokeColor=none;fillColor=none;connectable=0;" value="«component»" vertex="1">
+          <mxGeometry height="10.8" width="68.938" x="14" y="8.45" as="geometry" />
+        </mxCell>
+        <mxCell id="text-16" parent="performance" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=15;fontStyle=1;fontColor=#10243B;strokeColor=none;fillColor=none;connectable=0;" value="Performance and timing" vertex="1">
+          <mxGeometry height="18" width="211.78" x="14" y="22.75" as="geometry" />
+        </mxCell>
+        <mxCell id="text-17" parent="performance" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=10.5;fontStyle=0;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="Benchmark.cpp · runBenchmark(output)" vertex="1">
+          <mxGeometry height="12.6" width="219.541" x="14" y="59.025" as="geometry" />
+        </mxCell>
+        <mxCell id="text-18" parent="performance" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=10.5;fontStyle=0;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="Times four operations with steady_clock." vertex="1">
+          <mxGeometry height="12.6" width="222.0403" x="14" y="76.025" as="geometry" />
+        </mxCell>
+        <mxCell id="text-19" parent="performance" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=10.5;fontStyle=0;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="Uses a fresh RoboticsLab for each dataset." vertex="1">
+          <mxGeometry height="12.6" width="232.0046" x="14" y="93.025" as="geometry" />
+        </mxCell>
+        <mxCell id="persistence" parent="1" style="group;connectable=1;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="137" width="258" x="45" y="279" as="geometry" />
+        </mxCell>
+        <mxCell id="persistence-body" parent="persistence" style="rounded=1;absoluteArcSize=1;arcSize=16;strokeColor=#C7D6E3;fillColor=#FFFFFF;strokeWidth=1.25;connectable=0;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="137" width="258" as="geometry" />
+        </mxCell>
+        <mxCell id="persistence-header" parent="persistence" style="rounded=1;absoluteArcSize=1;arcSize=14;strokeColor=none;fillColor=#E2F5F1;strokeWidth=0;connectable=0;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="48" width="256" x="1" y="1" as="geometry" />
+        </mxCell>
+        <mxCell id="text-20" parent="persistence" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=9;fontStyle=0;fontColor=#006E68;strokeColor=none;fillColor=none;connectable=0;" value="«component»" vertex="1">
+          <mxGeometry height="10.8" width="68.938" x="14" y="8.45" as="geometry" />
+        </mxCell>
+        <mxCell id="text-21" parent="persistence" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=15;fontStyle=1;fontColor=#10243B;strokeColor=none;fillColor=none;connectable=0;" value="Persistence" vertex="1">
+          <mxGeometry height="18" width="105.64" x="14" y="22.75" as="geometry" />
+        </mxCell>
+        <mxCell id="text-22" parent="persistence" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=10.5;fontStyle=0;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="Persistence.h / .cpp" vertex="1">
+          <mxGeometry height="12.6" width="110.089" x="14" y="59.025" as="geometry" />
+        </mxCell>
+        <mxCell id="text-23" parent="persistence" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=10.5;fontStyle=0;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="Loads, saves, and exports records." vertex="1">
+          <mxGeometry height="12.6" width="190.1305" x="14" y="76.025" as="geometry" />
+        </mxCell>
+        <mxCell id="text-24" parent="persistence" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=10.5;fontStyle=0;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="Checks the file before replacing lab state." vertex="1">
+          <mxGeometry height="12.6" width="226.8175" x="14" y="93.025" as="geometry" />
+        </mxCell>
+        <mxCell id="controller" parent="1" style="group;connectable=1;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="116" width="257" x="393" y="279" as="geometry" />
+        </mxCell>
+        <mxCell id="controller-body" parent="controller" style="rounded=1;absoluteArcSize=1;arcSize=16;strokeColor=#C7D6E3;fillColor=#FFFFFF;strokeWidth=1.25;connectable=0;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="116" width="257" as="geometry" />
+        </mxCell>
+        <mxCell id="controller-header" parent="controller" style="rounded=1;absoluteArcSize=1;arcSize=14;strokeColor=none;fillColor=#E2F5F1;strokeWidth=0;connectable=0;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="48" width="255" x="1" y="1" as="geometry" />
+        </mxCell>
+        <mxCell id="text-25" parent="controller" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=9;fontStyle=0;fontColor=#006E68;strokeColor=none;fillColor=none;connectable=0;" value="«component»" vertex="1">
+          <mxGeometry height="10.8" width="68.938" x="14" y="8.45" as="geometry" />
+        </mxCell>
+        <mxCell id="text-26" parent="controller" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=15;fontStyle=1;fontColor=#10243B;strokeColor=none;fillColor=none;connectable=0;" value="Lab controller" vertex="1">
+          <mxGeometry height="18" width="125.2449" x="14" y="22.75" as="geometry" />
+        </mxCell>
+        <mxCell id="text-27" parent="controller" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=10.5;fontStyle=0;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="RoboticsLab.h / .cpp" vertex="1">
+          <mxGeometry height="12.6" width="113.7115" x="14" y="59.025" as="geometry" />
+        </mxCell>
+        <mxCell id="text-28" parent="controller" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=10.5;fontStyle=0;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="Manages robots, sensors, and missions." vertex="1">
+          <mxGeometry height="12.6" width="216.5695" x="14" y="76.025" as="geometry" />
+        </mxCell>
+        <mxCell id="text-29" parent="controller" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=10.5;fontStyle=0;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="Updates commands, readings, and queue." vertex="1">
+          <mxGeometry height="12.6" width="230.0094" x="14" y="93.025" as="geometry" />
+        </mxCell>
+        <mxCell id="log-file" parent="1" style="group;connectable=1;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="89" width="198" x="977" y="279" as="geometry" />
+        </mxCell>
+        <mxCell id="log-file-body" parent="log-file" style="rounded=1;absoluteArcSize=1;arcSize=16;strokeColor=#C7D6E3;fillColor=#FFFFFF;strokeWidth=1.25;connectable=0;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="89" width="198" as="geometry" />
+        </mxCell>
+        <mxCell id="log-file-header" parent="log-file" style="rounded=1;absoluteArcSize=1;arcSize=14;strokeColor=none;fillColor=#FBF0DE;strokeWidth=0;connectable=0;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="48" width="196" x="1" y="1" as="geometry" />
+        </mxCell>
+        <mxCell id="text-30" parent="log-file" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=9;fontStyle=0;fontColor=#895518;strokeColor=none;fillColor=none;connectable=0;" value="«artifact»" vertex="1">
+          <mxGeometry height="10.8" width="50.425" x="14" y="8.45" as="geometry" />
+        </mxCell>
+        <mxCell id="text-31" parent="log-file" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=15;fontStyle=1;fontColor=#10243B;strokeColor=none;fillColor=none;connectable=0;" value="performance_log.txt" vertex="1">
+          <mxGeometry height="18" width="178.4353" x="14" y="22.75" as="geometry" />
+        </mxCell>
+        <mxCell id="text-32" parent="log-file" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=10.5;fontStyle=0;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="Appends benchmark results." vertex="1">
+          <mxGeometry height="12.6" width="157.4648" x="14" y="59.025" as="geometry" />
+        </mxCell>
+        <mxCell id="data-file" parent="1" style="group;connectable=1;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="89" width="209" x="45" y="483" as="geometry" />
+        </mxCell>
+        <mxCell id="data-file-body" parent="data-file" style="rounded=1;absoluteArcSize=1;arcSize=16;strokeColor=#C7D6E3;fillColor=#FFFFFF;strokeWidth=1.25;connectable=0;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="89" width="209" as="geometry" />
+        </mxCell>
+        <mxCell id="data-file-header" parent="data-file" style="rounded=1;absoluteArcSize=1;arcSize=14;strokeColor=none;fillColor=#E2F5F1;strokeWidth=0;connectable=0;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="48" width="207" x="1" y="1" as="geometry" />
+        </mxCell>
+        <mxCell id="text-33" parent="data-file" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=9;fontStyle=0;fontColor=#006E68;strokeColor=none;fillColor=none;connectable=0;" value="«artifact»" vertex="1">
+          <mxGeometry height="10.8" width="50.425" x="14" y="8.45" as="geometry" />
+        </mxCell>
+        <mxCell id="text-34" parent="data-file" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=15;fontStyle=1;fontColor=#10243B;strokeColor=none;fillColor=none;connectable=0;" value="lab_data.txt" vertex="1">
+          <mxGeometry height="18" width="108.385" x="14" y="22.75" as="geometry" />
+        </mxCell>
+        <mxCell id="text-35" parent="data-file" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=10.5;fontStyle=0;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="Load and save." vertex="1">
+          <mxGeometry height="12.6" width="86.737" x="14" y="59.025" as="geometry" />
+        </mxCell>
+        <mxCell id="backup-file" parent="1" style="group;connectable=1;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="89" width="199" x="45" y="592" as="geometry" />
+        </mxCell>
+        <mxCell id="backup-file-body" parent="backup-file" style="rounded=1;absoluteArcSize=1;arcSize=16;strokeColor=#C7D6E3;fillColor=#FFFFFF;strokeWidth=1.25;connectable=0;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="89" width="199" as="geometry" />
+        </mxCell>
+        <mxCell id="backup-file-header" parent="backup-file" style="rounded=1;absoluteArcSize=1;arcSize=14;strokeColor=none;fillColor=#E2F5F1;strokeWidth=0;connectable=0;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="48" width="197" x="1" y="1" as="geometry" />
+        </mxCell>
+        <mxCell id="text-36" parent="backup-file" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=9;fontStyle=0;fontColor=#006E68;strokeColor=none;fillColor=none;connectable=0;" value="«artifact»" vertex="1">
+          <mxGeometry height="10.8" width="50.425" x="14" y="8.45" as="geometry" />
+        </mxCell>
+        <mxCell id="text-37" parent="backup-file" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=15;fontStyle=1;fontColor=#10243B;strokeColor=none;fillColor=none;connectable=0;" value="lab_backup.txt" vertex="1">
+          <mxGeometry height="18" width="131.38" x="14" y="22.75" as="geometry" />
+        </mxCell>
+        <mxCell id="text-38" parent="backup-file" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=10.5;fontStyle=0;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="Export backup." vertex="1">
+          <mxGeometry height="12.6" width="86.338" x="14" y="59.025" as="geometry" />
+        </mxCell>
+        <mxCell id="domain-objects" parent="1" style="group;connectable=1;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="116" width="257" x="393" y="468" as="geometry" />
+        </mxCell>
+        <mxCell id="domain-objects-body" parent="domain-objects" style="rounded=1;absoluteArcSize=1;arcSize=16;strokeColor=#C7D6E3;fillColor=#FFFFFF;strokeWidth=1.25;connectable=0;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="116" width="257" as="geometry" />
+        </mxCell>
+        <mxCell id="domain-objects-header" parent="domain-objects" style="rounded=1;absoluteArcSize=1;arcSize=14;strokeColor=none;fillColor=#F0EBFB;strokeWidth=0;connectable=0;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="48" width="255" x="1" y="1" as="geometry" />
+        </mxCell>
+        <mxCell id="text-39" parent="domain-objects" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=9;fontStyle=0;fontColor=#5C448E;strokeColor=none;fillColor=none;connectable=0;" value="«component»" vertex="1">
+          <mxGeometry height="10.8" width="68.938" x="14" y="8.45" as="geometry" />
+        </mxCell>
+        <mxCell id="text-40" parent="domain-objects" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=15;fontStyle=1;fontColor=#10243B;strokeColor=none;fillColor=none;connectable=0;" value="Domain objects" vertex="1">
+          <mxGeometry height="18" width="137.905" x="14" y="22.75" as="geometry" />
+        </mxCell>
+        <mxCell id="text-41" parent="domain-objects" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=10.5;fontStyle=0;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="Robot, Sensor and its three subtypes" vertex="1">
+          <mxGeometry height="12.6" width="201.9536" x="14" y="59.025" as="geometry" />
+        </mxCell>
+        <mxCell id="text-42" parent="domain-objects" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=10.5;fontStyle=0;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="Mission, SurveyMission, DeliveryMission" vertex="1">
+          <mxGeometry height="12.6" width="217.2416" x="14" y="76.025" as="geometry" />
+        </mxCell>
+        <mxCell id="text-43" parent="domain-objects" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=10.5;fontStyle=0;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="Command and SensorReading" vertex="1">
+          <mxGeometry height="12.6" width="166.5055" x="14" y="93.025" as="geometry" />
+        </mxCell>
+        <mxCell id="data-structures" parent="1" style="group;connectable=1;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="116" width="382" x="793" y="468" as="geometry" />
+        </mxCell>
+        <mxCell id="data-structures-body" parent="data-structures" style="rounded=1;absoluteArcSize=1;arcSize=16;strokeColor=#C7D6E3;fillColor=#FFFFFF;strokeWidth=1.25;connectable=0;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="116" width="382" as="geometry" />
+        </mxCell>
+        <mxCell id="data-structures-header" parent="data-structures" style="rounded=1;absoluteArcSize=1;arcSize=14;strokeColor=none;fillColor=#F0EBFB;strokeWidth=0;connectable=0;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="48" width="380" x="1" y="1" as="geometry" />
+        </mxCell>
+        <mxCell id="text-44" parent="data-structures" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=9;fontStyle=0;fontColor=#5C448E;strokeColor=none;fillColor=none;connectable=0;" value="«component»" vertex="1">
+          <mxGeometry height="10.8" width="68.938" x="14" y="8.45" as="geometry" />
+        </mxCell>
+        <mxCell id="text-45" parent="data-structures" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=15;fontStyle=1;fontColor=#10243B;strokeColor=none;fillColor=none;connectable=0;" value="Custom data structures" vertex="1">
+          <mxGeometry height="18" width="206.7249" x="14" y="22.75" as="geometry" />
+        </mxCell>
+        <mxCell id="text-46" parent="data-structures" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=10.5;fontStyle=0;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="MissionQueue&lt;string&gt; stores pending mission IDs." vertex="1">
+          <mxGeometry height="12.6" width="276.5454" x="14" y="59.025" as="geometry" />
+        </mxCell>
+        <mxCell id="text-47" parent="data-structures" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=10.5;fontStyle=0;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="CommandStack&lt;Command&gt; stores undo/redo history." vertex="1">
+          <mxGeometry height="12.6" width="297.157" x="14" y="76.025" as="geometry" />
+        </mxCell>
+        <mxCell id="text-48" parent="data-structures" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=10.5;fontStyle=0;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="Both are backed by LinkedList&lt;T&gt;." vertex="1">
+          <mxGeometry height="12.6" width="193.2702" x="14" y="93.025" as="geometry" />
+        </mxCell>
+        <mxCell id="label-background-1" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=6;fillColor=#F4F8FC;strokeColor=none;connectable=0;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="16" width="43.4874" x="318.2563" y="161" as="geometry" />
+        </mxCell>
+        <mxCell id="label-background-2" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=6;fillColor=#F4F8FC;strokeColor=none;connectable=0;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="16" width="69.7792" x="102.1104" y="248" as="geometry" />
+        </mxCell>
+        <mxCell id="label-background-3" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=6;fillColor=#F4F8FC;strokeColor=none;connectable=0;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="16" width="71.1802" x="316.4099" y="282" as="geometry" />
+        </mxCell>
+        <mxCell id="label-background-4" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=6;fillColor=#F4F8FC;strokeColor=none;connectable=0;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="16" width="70.5586" x="537.7207" y="247" as="geometry" />
+        </mxCell>
+        <mxCell id="label-background-5" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=6;fillColor=#F4F8FC;strokeColor=none;connectable=0;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="16" width="106.5084" x="666.7458" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="label-background-6" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=6;fillColor=#F4F8FC;strokeColor=none;connectable=0;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="16" width="96.7114" x="298.6443" y="358" as="geometry" />
+        </mxCell>
+        <mxCell id="label-background-7" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=6;fillColor=#F4F8FC;strokeColor=none;connectable=0;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="16" width="115.781" x="726.1095" y="313" as="geometry" />
+        </mxCell>
+        <mxCell id="label-background-8" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=6;fillColor=#F4F8FC;strokeColor=none;connectable=0;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="16" width="39.7208" x="550.1396" y="429" as="geometry" />
+        </mxCell>
+        <mxCell id="label-background-9" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=6;fillColor=#F4F8FC;strokeColor=none;connectable=0;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="16" width="36.5154" x="768.7423" y="409" as="geometry" />
+        </mxCell>
+        <mxCell id="label-background-10" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=6;fillColor=#F4F8FC;strokeColor=none;connectable=0;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="16" width="57.6721" x="1031.1639" y="249" as="geometry" />
+        </mxCell>
+        <mxCell id="text-1" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=11;fontStyle=1;fontColor=#006E68;strokeColor=none;fillColor=none;connectable=0;" value="ROBOTICS LAB MISSION &amp; SENSOR DATA MANAGER" vertex="1">
+          <mxGeometry height="13.2" width="326.3631" x="45" y="20.55" as="geometry" />
+        </mxCell>
+        <mxCell id="text-2" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=30;fontStyle=1;fontColor=#10243B;strokeColor=none;fillColor=none;connectable=0;" value="System Architecture UML" vertex="1">
+          <mxGeometry height="36" width="436.9" x="45" y="36.5" as="geometry" />
+        </mxCell>
+        <mxCell id="text-3" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=12;fontStyle=0;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="Component view of the C++ console application, storage, and timing" vertex="1">
+          <mxGeometry height="14.4" width="424.576" x="46" y="77.6" as="geometry" />
+        </mxCell>
+        <mxCell id="text-49" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=9.5;fontStyle=1;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="starts" vertex="1">
+          <mxGeometry height="11.4" width="38.483" x="324.2563" y="162.975" as="geometry" />
+        </mxCell>
+        <mxCell id="text-50" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=9.5;fontStyle=1;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="load / save" vertex="1">
+          <mxGeometry height="11.4" width="64.779" x="108.1104" y="249.975" as="geometry" />
+        </mxCell>
+        <mxCell id="text-51" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=9.5;fontStyle=1;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="file actions" vertex="1">
+          <mxGeometry height="11.4" width="66.1851" x="322.4099" y="283.975" as="geometry" />
+        </mxCell>
+        <mxCell id="text-52" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=9.5;fontStyle=1;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="lab actions" vertex="1">
+          <mxGeometry height="11.4" width="65.5674" x="543.7207" y="248.975" as="geometry" />
+        </mxCell>
+        <mxCell id="text-53" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=9.5;fontStyle=1;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="starts benchmark" vertex="1">
+          <mxGeometry height="11.4" width="101.5059" x="672.7458" y="157.975" as="geometry" />
+        </mxCell>
+        <mxCell id="text-54" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=9.5;fontStyle=1;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="reads / restores" vertex="1">
+          <mxGeometry height="11.4" width="91.6925" x="304.6443" y="359.975" as="geometry" />
+        </mxCell>
+        <mxCell id="text-55" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=9.5;fontStyle=1;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="uses temporary lab" vertex="1">
+          <mxGeometry height="11.4" width="110.7779" x="732.1095" y="314.975" as="geometry" />
+        </mxCell>
+        <mxCell id="text-56" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=9.5;fontStyle=1;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="owns" vertex="1">
+          <mxGeometry height="11.4" width="34.721" x="556.1396" y="430.975" as="geometry" />
+        </mxCell>
+        <mxCell id="text-57" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=9.5;fontStyle=1;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="uses" vertex="1">
+          <mxGeometry height="11.4" width="31.51" x="774.7423" y="410.975" as="geometry" />
+        </mxCell>
+        <mxCell id="text-58" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=9.5;fontStyle=1;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="appends" vertex="1">
+          <mxGeometry height="11.4" width="52.676" x="1037.1639" y="250.975" as="geometry" />
+        </mxCell>
+        <mxCell id="text-59" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=10.6;fontStyle=0;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="Dashed arrow = component dependency. File arrows show the component that accesses each file." vertex="1">
+          <mxGeometry height="12.72" width="532.4102" x="45" y="722.93" as="geometry" />
+        </mxCell>
+        <mxCell id="text-60" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;fontFamily=Times New Roman;fontSize=10.6;fontStyle=0;fontColor=#425A70;strokeColor=none;fillColor=none;connectable=0;" value="View current records reads the active lab through the menu. The benchmark measures an independent lab instance." vertex="1">
+          <mxGeometry height="12.72" width="629.3683" x="45" y="741.93" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

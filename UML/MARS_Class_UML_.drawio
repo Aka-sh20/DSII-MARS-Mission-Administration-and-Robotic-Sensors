@@ -1,0 +1,1396 @@
+<mxfile host="app.diagrams.net" compressed="false" pages="19">
+  <diagram id="mars-page-0" name="Robot">
+    <mxGraphModel dx="959" dy="952" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="959" pageHeight="1049" background="#F7F9FC" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="group;connectable=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="31" y="31" width="896" height="987" />
+        </mxCell>
+        <mxCell id="3" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#607B91;strokeWidth=2;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="0" y="0" width="896" height="987" />
+        </mxCell>
+        <mxCell id="4" value="Robot" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=43;fontColor=#193042;fillColor=#DDE9F3;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="1" width="894" height="79" />
+        </mxCell>
+        <mxCell id="5" value="Robot.h" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=18;fontColor=#193042;fillColor=#DDE9F3;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="80" width="894" height="42" />
+        </mxCell>
+        <mxCell id="6" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="123" width="894" height="1" />
+        </mxCell>
+        <mxCell id="7" value="Private members" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="124" width="894" height="42" />
+        </mxCell>
+        <mxCell id="8" value="- id: string" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="168" width="894" height="35" />
+        </mxCell>
+        <mxCell id="9" value="- name: string" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="203" width="894" height="34" />
+        </mxCell>
+        <mxCell id="10" value="- x: int" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="237" width="894" height="35" />
+        </mxCell>
+        <mxCell id="11" value="- y: int" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="272" width="894" height="35" />
+        </mxCell>
+        <mxCell id="12" value="- batteryLevel: int" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="307" width="894" height="35" />
+        </mxCell>
+        <mxCell id="13" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="353" width="894" height="1" />
+        </mxCell>
+        <mxCell id="14" value="Public members" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="354" width="894" height="41" />
+        </mxCell>
+        <mxCell id="15" value="+ Robot()" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="398" width="894" height="34" />
+        </mxCell>
+        <mxCell id="16" value="+ Robot(robotId: const string&amp;, robotName: const string&amp;, startX: const int, startY: const int)" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="432" width="894" height="35" />
+        </mxCell>
+        <mxCell id="17" value="+ Robot(other: const Robot&amp;)" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="467" width="894" height="35" />
+        </mxCell>
+        <mxCell id="18" value="+ getId() const: const string&amp;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="502" width="894" height="34" />
+        </mxCell>
+        <mxCell id="19" value="+ getName() const: const string&amp;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="536" width="894" height="35" />
+        </mxCell>
+        <mxCell id="20" value="+ getX() const: int" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="571" width="894" height="35" />
+        </mxCell>
+        <mxCell id="21" value="+ getY() const: int" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="606" width="894" height="35" />
+        </mxCell>
+        <mxCell id="22" value="+ getBatteryLevel() const: int" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="641" width="894" height="34" />
+        </mxCell>
+        <mxCell id="23" value="+ setName(newName: const string&amp;): bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="675" width="894" height="35" />
+        </mxCell>
+        <mxCell id="24" value="+ setBatteryLevel(newLevel: const int): bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="710" width="894" height="35" />
+        </mxCell>
+        <mxCell id="25" value="+ setPosition(newX: const int, newY: const int): void" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="745" width="894" height="35" />
+        </mxCell>
+        <mxCell id="26" value="+ setId(newId: const string&amp;): bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="780" width="894" height="34" />
+        </mxCell>
+        <mxCell id="27" value="+ setX(newX: const int): void" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="814" width="894" height="35" />
+        </mxCell>
+        <mxCell id="28" value="+ setY(newY: const int): void" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="849" width="894" height="35" />
+        </mxCell>
+        <mxCell id="29" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="895" width="894" height="1" />
+        </mxCell>
+        <mxCell id="30" value="Non-member stream operator declared as a friend" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="896" width="894" height="41" />
+        </mxCell>
+        <mxCell id="31" value="«friend» operator&lt;&lt;(output: ostream&amp;, robot: const Robot&amp;): ostream&amp;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="940" width="894" height="34" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="mars-page-1" name="RoboticsLab1">
+    <mxGraphModel dx="1337" dy="952" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1337" pageHeight="1063" background="#F7F9FC" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="group;connectable=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="31" y="31" width="1275" height="1001" />
+        </mxCell>
+        <mxCell id="3" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#607B91;strokeWidth=2;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="0" y="0" width="1275" height="1000" />
+        </mxCell>
+        <mxCell id="4" value="RoboticsLab  |  Part 1 of 3" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=43;fontColor=#193042;fillColor=#DDE9F3;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="1" width="1272" height="79" />
+        </mxCell>
+        <mxCell id="5" value="RoboticsLab.h  |  Three views of the same C++ class" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=18;fontColor=#193042;fillColor=#DDE9F3;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="80" width="1272" height="42" />
+        </mxCell>
+        <mxCell id="6" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="123" width="1272" height="1" />
+        </mxCell>
+        <mxCell id="7" value="Private members" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="124" width="1272" height="42" />
+        </mxCell>
+        <mxCell id="8" value="- robots: unordered_map&lt;string, Robot&gt;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="168" width="1272" height="35" />
+        </mxCell>
+        <mxCell id="9" value="- sensors: unordered_map&lt;string, vector&lt;unique_ptr&lt;Sensor&gt;&gt;&gt;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="203" width="1272" height="34" />
+        </mxCell>
+        <mxCell id="10" value="- missions: unordered_map&lt;string, unique_ptr&lt;Mission&gt;&gt;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="237" width="1272" height="35" />
+        </mxCell>
+        <mxCell id="11" value="- missionQueue: MissionQueue&lt;string&gt;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="272" width="1272" height="35" />
+        </mxCell>
+        <mxCell id="12" value="- undoHistory: unordered_map&lt;string, CommandStack&lt;Command&gt;&gt;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="307" width="1272" height="35" />
+        </mxCell>
+        <mxCell id="13" value="- replayHistory: unordered_map&lt;string, CommandStack&lt;Command&gt;&gt;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="342" width="1272" height="34" />
+        </mxCell>
+        <mxCell id="14" value="- readings: vector&lt;SensorReading&gt;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="376" width="1272" height="35" />
+        </mxCell>
+        <mxCell id="15" value="- getHistories(replay: const bool) const: CommandHistories" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="411" width="1272" height="35" />
+        </mxCell>
+        <mxCell id="16" value="- setHistories(records: const CommandHistories&amp;, replay: const bool): bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="446" width="1272" height="34" />
+        </mxCell>
+        <mxCell id="17" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="492" width="1272" height="1" />
+        </mxCell>
+        <mxCell id="18" value="Public members — Construction and robot operations" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="493" width="1272" height="41" />
+        </mxCell>
+        <mxCell id="19" value="+ using SensorAttachments = unordered_map&lt;string, vector&lt;const Sensor*&gt;&gt;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="536" width="1272" height="35" />
+        </mxCell>
+        <mxCell id="20" value="+ using CommandHistories = unordered_map&lt;string, vector&lt;Command&gt;&gt;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="571" width="1272" height="35" />
+        </mxCell>
+        <mxCell id="21" value="+ RoboticsLab() = default" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="606" width="1272" height="35" />
+        </mxCell>
+        <mxCell id="22" value="+ RoboticsLab(other: const RoboticsLab&amp;)" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="641" width="1272" height="34" />
+        </mxCell>
+        <mxCell id="23" value="+ operator=(other: const RoboticsLab&amp;): RoboticsLab&amp;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="675" width="1272" height="35" />
+        </mxCell>
+        <mxCell id="24" value="+ ~RoboticsLab() = default" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="710" width="1272" height="35" />
+        </mxCell>
+        <mxCell id="25" value="+ addRobot(id: const string&amp;, name: const string&amp;, x: const int, y: const int): bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="745" width="1272" height="35" />
+        </mxCell>
+        <mxCell id="26" value="+ findRobot(id: const string&amp;) const: const Robot*" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="780" width="1272" height="34" />
+        </mxCell>
+        <mxCell id="27" value="+ findRobotsByName(name: const string&amp;) const: vector&lt;Robot&gt;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="814" width="1272" height="35" />
+        </mxCell>
+        <mxCell id="28" value="+ robotsByBattery() const: vector&lt;Robot&gt;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="849" width="1272" height="35" />
+        </mxCell>
+        <mxCell id="29" value="+ renameRobot(id: const string&amp;, name: const string&amp;): bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="884" width="1272" height="34" />
+        </mxCell>
+        <mxCell id="30" value="+ updateBattery(id: const string&amp;, battery: const int): bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="918" width="1272" height="35" />
+        </mxCell>
+        <mxCell id="31" value="+ deleteRobot(id: const string&amp;): bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="953" width="1272" height="35" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="mars-page-2" name="RoboticsLab2">
+    <mxGraphModel dx="1337" dy="952" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1337" pageHeight="1167" background="#F7F9FC" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="group;connectable=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="31" y="31" width="1275" height="1105" />
+        </mxCell>
+        <mxCell id="3" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#607B91;strokeWidth=2;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="0" y="0" width="1275" height="1104" />
+        </mxCell>
+        <mxCell id="4" value="RoboticsLab  |  Part 2 of 3" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=43;fontColor=#193042;fillColor=#DDE9F3;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="1" width="1272" height="79" />
+        </mxCell>
+        <mxCell id="5" value="RoboticsLab.h  |  Three views of the same C++ class" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=18;fontColor=#193042;fillColor=#DDE9F3;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="80" width="1272" height="42" />
+        </mxCell>
+        <mxCell id="6" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="123" width="1272" height="1" />
+        </mxCell>
+        <mxCell id="7" value="Private members" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="124" width="1272" height="42" />
+        </mxCell>
+        <mxCell id="8" value="- robots: unordered_map&lt;string, Robot&gt;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="168" width="1272" height="35" />
+        </mxCell>
+        <mxCell id="9" value="- sensors: unordered_map&lt;string, vector&lt;unique_ptr&lt;Sensor&gt;&gt;&gt;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="203" width="1272" height="34" />
+        </mxCell>
+        <mxCell id="10" value="- missions: unordered_map&lt;string, unique_ptr&lt;Mission&gt;&gt;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="237" width="1272" height="35" />
+        </mxCell>
+        <mxCell id="11" value="- missionQueue: MissionQueue&lt;string&gt;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="272" width="1272" height="35" />
+        </mxCell>
+        <mxCell id="12" value="- undoHistory: unordered_map&lt;string, CommandStack&lt;Command&gt;&gt;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="307" width="1272" height="35" />
+        </mxCell>
+        <mxCell id="13" value="- replayHistory: unordered_map&lt;string, CommandStack&lt;Command&gt;&gt;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="342" width="1272" height="34" />
+        </mxCell>
+        <mxCell id="14" value="- readings: vector&lt;SensorReading&gt;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="376" width="1272" height="35" />
+        </mxCell>
+        <mxCell id="15" value="- getHistories(replay: const bool) const: CommandHistories" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="411" width="1272" height="35" />
+        </mxCell>
+        <mxCell id="16" value="- setHistories(records: const CommandHistories&amp;, replay: const bool): bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="446" width="1272" height="34" />
+        </mxCell>
+        <mxCell id="17" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="492" width="1272" height="1" />
+        </mxCell>
+        <mxCell id="18" value="Public members — Sensors, readings and missions" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="493" width="1272" height="41" />
+        </mxCell>
+        <mxCell id="19" value="+ attachSensor(robotId: const string&amp;, sensorId: const string&amp;, type: const string&amp;, errorMessage: string* const = nullptr): bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="536" width="1272" height="35" />
+        </mxCell>
+        <mxCell id="20" value="+ findSensorOwner(sensorId: const string&amp;) const: string" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="571" width="1272" height="35" />
+        </mxCell>
+        <mxCell id="21" value="+ detachSensor(robotId: const string&amp;, sensorId: const string&amp;): bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="606" width="1272" height="35" />
+        </mxCell>
+        <mxCell id="22" value="+ getSensors(robotId: const string&amp;) const: vector&lt;const Sensor*&gt;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="641" width="1272" height="34" />
+        </mxCell>
+        <mxCell id="23" value="+ collectReadings(robotId: const string&amp;): bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="675" width="1272" height="35" />
+        </mxCell>
+        <mxCell id="24" value="+ getReadings(robotId: const string&amp;) const: vector&lt;SensorReading&gt;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="710" width="1272" height="35" />
+        </mxCell>
+        <mxCell id="25" value="+ getAllReadings() const: const vector&lt;SensorReading&gt;&amp;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="745" width="1272" height="35" />
+        </mxCell>
+        <mxCell id="26" value="+ restoreReading(reading: const SensorReading&amp;): bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="780" width="1272" height="34" />
+        </mxCell>
+        <mxCell id="27" value="+ scheduleMission(id: const string&amp;, robotId: const string&amp;, type: const string&amp;, x: const int, y: const int): bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="814" width="1272" height="35" />
+        </mxCell>
+        <mxCell id="28" value="+ restoreMission(id: const string&amp;, robotId: const string&amp;, type: const string&amp;, x: const int, y: const int, status: const MissionStatus): bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="849" width="1272" height="35" />
+        </mxCell>
+        <mxCell id="29" value="+ findMission(id: const string&amp;) const: const Mission*" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="884" width="1272" height="34" />
+        </mxCell>
+        <mxCell id="30" value="+ getMissionQueue() const: vector&lt;const Mission*&gt;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="918" width="1272" height="35" />
+        </mxCell>
+        <mxCell id="31" value="+ getMissions() const: vector&lt;const Mission*&gt;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="953" width="1272" height="35" />
+        </mxCell>
+        <mxCell id="32" value="+ runNextMission(): string" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="988" width="1272" height="35" />
+        </mxCell>
+        <mxCell id="33" value="+ cancelMission(id: const string&amp;): bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="1023" width="1272" height="34" />
+        </mxCell>
+        <mxCell id="34" value="+ deleteMission(id: const string&amp;): bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="1057" width="1272" height="35" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="mars-page-3" name="RoboticsLab3">
+    <mxGraphModel dx="1354" dy="865" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1337" pageHeight="1362" background="#F7F9FC" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="group;connectable=1;" value="" vertex="1">
+          <mxGeometry height="1300" width="1275" x="31" y="31" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="2" style="rounded=0;fillColor=#FFFFFF;strokeColor=#607B91;strokeWidth=2;connectable=0;" value="" vertex="1">
+          <mxGeometry height="1299" width="1275" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=43;fontColor=#193042;fillColor=#DDE9F3;fontStyle=1;" value="RoboticsLab  |  Part 3 of 3" vertex="1">
+          <mxGeometry height="79" width="1272" x="1" y="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=18;fontColor=#193042;fillColor=#DDE9F3;fontStyle=0;" value="RoboticsLab.h  |  Three views of the same C++ class" vertex="1">
+          <mxGeometry height="42" width="1272" x="1" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="2" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1272" x="1" y="123" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" value="Private members" vertex="1">
+          <mxGeometry height="42" width="1272" x="1" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="- robots: unordered_map&lt;string, Robot&gt;" vertex="1">
+          <mxGeometry height="35" width="1272" x="1" y="168" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="- sensors: unordered_map&lt;string, vector&lt;unique_ptr&lt;Sensor&gt;&gt;&gt;" vertex="1">
+          <mxGeometry height="34" width="1272" x="1" y="203" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="- missions: unordered_map&lt;string, unique_ptr&lt;Mission&gt;&gt;" vertex="1">
+          <mxGeometry height="35" width="1272" x="1" y="237" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="- missionQueue: MissionQueue&lt;string&gt;" vertex="1">
+          <mxGeometry height="35" width="1272" x="1" y="272" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="- undoHistory: unordered_map&lt;string, CommandStack&lt;Command&gt;&gt;" vertex="1">
+          <mxGeometry height="35" width="1272" x="1" y="307" as="geometry" />
+        </mxCell>
+        <mxCell id="13" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="- replayHistory: unordered_map&lt;string, CommandStack&lt;Command&gt;&gt;" vertex="1">
+          <mxGeometry height="34" width="1272" x="1" y="342" as="geometry" />
+        </mxCell>
+        <mxCell id="14" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="- readings: vector&lt;SensorReading&gt;" vertex="1">
+          <mxGeometry height="35" width="1272" x="1" y="376" as="geometry" />
+        </mxCell>
+        <mxCell id="15" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="- getHistories(replay: const bool) const: CommandHistories" vertex="1">
+          <mxGeometry height="35" width="1272" x="1" y="411" as="geometry" />
+        </mxCell>
+        <mxCell id="16" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="- setHistories(records: const CommandHistories&amp;, replay: const bool): bool" vertex="1">
+          <mxGeometry height="34" width="1272" x="1" y="446" as="geometry" />
+        </mxCell>
+        <mxCell id="17" parent="2" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1272" x="1" y="492" as="geometry" />
+        </mxCell>
+        <mxCell id="18" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" value="Public members — Movement and record access" vertex="1">
+          <mxGeometry height="41" width="1272" x="1" y="493" as="geometry" />
+        </mxCell>
+        <mxCell id="19" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ moveRobot(id: const string&amp;, x: const int, y: const int): bool" vertex="1">
+          <mxGeometry height="35" width="1272" x="1" y="536" as="geometry" />
+        </mxCell>
+        <mxCell id="20" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ undoMove(id: const string&amp;): bool" vertex="1">
+          <mxGeometry height="35" width="1272" x="1" y="571" as="geometry" />
+        </mxCell>
+        <mxCell id="21" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ replayMove(id: const string&amp;): bool" vertex="1">
+          <mxGeometry height="35" width="1272" x="1" y="606" as="geometry" />
+        </mxCell>
+        <mxCell id="22" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ getCommandHistory(id: const string&amp;, replay: const bool) const: vector&lt;Command&gt;" vertex="1">
+          <mxGeometry height="34" width="1272" x="1" y="641" as="geometry" />
+        </mxCell>
+        <mxCell id="23" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ restoreCommand(command: const Command&amp;, replay: const bool): bool" vertex="1">
+          <mxGeometry height="35" width="1272" x="1" y="675" as="geometry" />
+        </mxCell>
+        <mxCell id="24" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ commandHistoryMatchesRobots() const: bool" vertex="1">
+          <mxGeometry height="35" width="1272" x="1" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="25" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ swapContents(other: RoboticsLab&amp;): void" vertex="1">
+          <mxGeometry height="35" width="1272" x="1" y="745" as="geometry" />
+        </mxCell>
+        <mxCell id="26" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ seedDemo(): bool" vertex="1">
+          <mxGeometry height="34" width="1272" x="1" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="27" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ getRobots() const: vector&lt;Robot&gt;" vertex="1">
+          <mxGeometry height="35" width="1272" x="1" y="814" as="geometry" />
+        </mxCell>
+        <mxCell id="28" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ setRobots(records: const vector&lt;Robot&gt;&amp;): bool" vertex="1">
+          <mxGeometry height="35" width="1272" x="1" y="849" as="geometry" />
+        </mxCell>
+        <mxCell id="29" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ getSensorAttachments() const: SensorAttachments" vertex="1">
+          <mxGeometry height="34" width="1272" x="1" y="884" as="geometry" />
+        </mxCell>
+        <mxCell id="30" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ setSensors(attachments: const SensorAttachments&amp;): bool" vertex="1">
+          <mxGeometry height="35" width="1272" x="1" y="918" as="geometry" />
+        </mxCell>
+        <mxCell id="31" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ setMissions(records: const vector&lt;const Mission*&gt;&amp;): bool" vertex="1">
+          <mxGeometry height="35" width="1272" x="1" y="953" as="geometry" />
+        </mxCell>
+        <mxCell id="32" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ setMissionQueue(ids: const vector&lt;string&gt;&amp;): bool" vertex="1">
+          <mxGeometry height="35" width="1272" x="1" y="988" as="geometry" />
+        </mxCell>
+        <mxCell id="33" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ setReadings(records: const vector&lt;SensorReading&gt;&amp;): bool" vertex="1">
+          <mxGeometry height="34" width="1272" x="1" y="1023" as="geometry" />
+        </mxCell>
+        <mxCell id="34" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ getUndoHistory() const: CommandHistories" vertex="1">
+          <mxGeometry height="35" width="1272" x="1" y="1057" as="geometry" />
+        </mxCell>
+        <mxCell id="35" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ setUndoHistory(records: const CommandHistories&amp;): bool" vertex="1">
+          <mxGeometry height="35" width="1272" x="1" y="1092" as="geometry" />
+        </mxCell>
+        <mxCell id="36" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ getReplayHistory() const: CommandHistories" vertex="1">
+          <mxGeometry height="34" width="1272" x="1" y="1127" as="geometry" />
+        </mxCell>
+        <mxCell id="37" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ setReplayHistory(records: const CommandHistories&amp;): bool" vertex="1">
+          <mxGeometry height="35" width="1272" x="1" y="1161" as="geometry" />
+        </mxCell>
+        <mxCell id="38" parent="2" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1272" x="1" y="1207" as="geometry" />
+        </mxCell>
+        <mxCell id="39" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" value="Non-member stream operator" vertex="1">
+          <mxGeometry height="42" width="1272" x="1" y="1208" as="geometry" />
+        </mxCell>
+        <mxCell id="40" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="«free» operator&lt;&lt;(output: ostream&amp;, lab: const RoboticsLab&amp;): ostream&amp;" vertex="1">
+          <mxGeometry height="35" width="1272" x="1" y="1252" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="mars-page-4" name="Persistence">
+    <mxGraphModel dx="796" dy="952" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="796" pageHeight="772" background="#F7F9FC" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="group;connectable=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="31" y="31" width="734" height="709" />
+        </mxCell>
+        <mxCell id="3" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#607B91;strokeWidth=2;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="0" y="0" width="734" height="709" />
+        </mxCell>
+        <mxCell id="4" value="Persistence" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=43;fontColor=#193042;fillColor=#DDE9F3;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="1" width="731" height="79" />
+        </mxCell>
+        <mxCell id="5" value="Persistence.h" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=18;fontColor=#193042;fillColor=#DDE9F3;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="80" width="731" height="42" />
+        </mxCell>
+        <mxCell id="6" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="123" width="731" height="1" />
+        </mxCell>
+        <mxCell id="7" value="Private members" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="124" width="731" height="42" />
+        </mxCell>
+        <mxCell id="8" value="- status: string" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="168" width="731" height="35" />
+        </mxCell>
+        <mxCell id="9" value="- canSave: bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="203" width="731" height="34" />
+        </mxCell>
+        <mxCell id="10" value="- setStatus(newStatus: const string&amp;): void" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="237" width="731" height="35" />
+        </mxCell>
+        <mxCell id="11" value="- setSaveAllowed(allowed: const bool): void" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="272" width="731" height="35" />
+        </mxCell>
+        <mxCell id="12" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="318" width="731" height="1" />
+        </mxCell>
+        <mxCell id="13" value="Public members" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="319" width="731" height="42" />
+        </mxCell>
+        <mxCell id="14" value="+ Persistence()" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="363" width="731" height="35" />
+        </mxCell>
+        <mxCell id="15" value="+ Persistence(other: const Persistence&amp;) = default" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="398" width="731" height="34" />
+        </mxCell>
+        <mxCell id="16" value="+ load(lab: RoboticsLab&amp;): bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="432" width="731" height="35" />
+        </mxCell>
+        <mxCell id="17" value="+ save(lab: const RoboticsLab&amp;): bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="467" width="731" height="35" />
+        </mxCell>
+        <mxCell id="18" value="+ backup(lab: const RoboticsLab&amp;): bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="502" width="731" height="34" />
+        </mxCell>
+        <mxCell id="19" value="+ getStatus() const: const string&amp;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="536" width="731" height="35" />
+        </mxCell>
+        <mxCell id="20" value="+ isSaveAllowed() const: bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="571" width="731" height="35" />
+        </mxCell>
+        <mxCell id="21" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="617" width="731" height="1" />
+        </mxCell>
+        <mxCell id="22" value="Non-member stream operator" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="618" width="731" height="42" />
+        </mxCell>
+        <mxCell id="23" value="«free» operator&lt;&lt;(output: ostream&amp;, files: const Persistence&amp;): ostream&amp;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="662" width="731" height="35" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="mars-page-5" name="Command">
+    <mxGraphModel dx="987" dy="952" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="987" pageHeight="1028" background="#F7F9FC" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="group;connectable=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="31" y="31" width="924" height="966" />
+        </mxCell>
+        <mxCell id="3" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#607B91;strokeWidth=2;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="0" y="0" width="924" height="965" />
+        </mxCell>
+        <mxCell id="4" value="Command" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=43;fontColor=#193042;fillColor=#DDE9F3;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="1" width="922" height="79" />
+        </mxCell>
+        <mxCell id="5" value="Command.h" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=18;fontColor=#193042;fillColor=#DDE9F3;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="80" width="922" height="42" />
+        </mxCell>
+        <mxCell id="6" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="123" width="922" height="1" />
+        </mxCell>
+        <mxCell id="7" value="Private members" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="124" width="922" height="42" />
+        </mxCell>
+        <mxCell id="8" value="- robotId: string" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="168" width="922" height="35" />
+        </mxCell>
+        <mxCell id="9" value="- oldX: int" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="203" width="922" height="34" />
+        </mxCell>
+        <mxCell id="10" value="- oldY: int" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="237" width="922" height="35" />
+        </mxCell>
+        <mxCell id="11" value="- newX: int" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="272" width="922" height="35" />
+        </mxCell>
+        <mxCell id="12" value="- newY: int" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="307" width="922" height="35" />
+        </mxCell>
+        <mxCell id="13" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="353" width="922" height="1" />
+        </mxCell>
+        <mxCell id="14" value="Public members" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="354" width="922" height="41" />
+        </mxCell>
+        <mxCell id="15" value="+ Command(robot: const Robot&amp;, newX: const int, newY: const int)" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="398" width="922" height="34" />
+        </mxCell>
+        <mxCell id="16" value="+ Command(id: const string&amp;, oldX: const int, oldY: const int, newX: const int, newY: const int)" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="432" width="922" height="35" />
+        </mxCell>
+        <mxCell id="17" value="+ Command(other: const Command&amp;) = default" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="467" width="922" height="35" />
+        </mxCell>
+        <mxCell id="18" value="+ getRobotId() const: const string&amp;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="502" width="922" height="34" />
+        </mxCell>
+        <mxCell id="19" value="+ getOldX() const: int" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="536" width="922" height="35" />
+        </mxCell>
+        <mxCell id="20" value="+ getOldY() const: int" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="571" width="922" height="35" />
+        </mxCell>
+        <mxCell id="21" value="+ getNewX() const: int" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="606" width="922" height="35" />
+        </mxCell>
+        <mxCell id="22" value="+ getNewY() const: int" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="641" width="922" height="34" />
+        </mxCell>
+        <mxCell id="23" value="+ apply(robot: Robot&amp;) const: bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="675" width="922" height="35" />
+        </mxCell>
+        <mxCell id="24" value="+ undo(robot: Robot&amp;) const: bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="710" width="922" height="35" />
+        </mxCell>
+        <mxCell id="25" value="+ setRobotId(newRobotId: const string&amp;): bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="745" width="922" height="35" />
+        </mxCell>
+        <mxCell id="26" value="+ setOldX(value: const int): void" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="780" width="922" height="34" />
+        </mxCell>
+        <mxCell id="27" value="+ setOldY(value: const int): void" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="814" width="922" height="35" />
+        </mxCell>
+        <mxCell id="28" value="+ setNewX(value: const int): void" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="849" width="922" height="35" />
+        </mxCell>
+        <mxCell id="29" value="+ setNewY(value: const int): void" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="884" width="922" height="34" />
+        </mxCell>
+        <mxCell id="30" value="+ operator==(other: const Command&amp;) const: bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="918" width="922" height="35" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="mars-page-6" name="Sensor">
+    <mxGraphModel dx="757" dy="952" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="757" pageHeight="716" background="#F7F9FC" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="group;connectable=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="31" y="31" width="695" height="653" />
+        </mxCell>
+        <mxCell id="3" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#607B91;strokeWidth=2;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="0" y="0" width="694" height="653" />
+        </mxCell>
+        <mxCell id="4" value="Sensor" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=43;fontColor=#193042;fillColor=#DDE9F3;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="1" width="692" height="79" />
+        </mxCell>
+        <mxCell id="5" value="Sensor.h  |  Abstract class" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=18;fontColor=#193042;fillColor=#DDE9F3;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="80" width="692" height="42" />
+        </mxCell>
+        <mxCell id="6" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="123" width="692" height="1" />
+        </mxCell>
+        <mxCell id="7" value="Private members" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="124" width="692" height="42" />
+        </mxCell>
+        <mxCell id="8" value="- id: string" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="168" width="692" height="35" />
+        </mxCell>
+        <mxCell id="9" value="- type: string" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="203" width="692" height="34" />
+        </mxCell>
+        <mxCell id="10" value="- virtual acceptsType(newType: const string&amp;) const: bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="237" width="692" height="35" />
+        </mxCell>
+        <mxCell id="11" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="283" width="692" height="1" />
+        </mxCell>
+        <mxCell id="12" value="Public members" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="284" width="692" height="42" />
+        </mxCell>
+        <mxCell id="13" value="+ Sensor(sensorId: const string&amp;, sensorType: const string&amp;)" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="328" width="692" height="35" />
+        </mxCell>
+        <mxCell id="14" value="+ Sensor(other: const Sensor&amp;) = default" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="363" width="692" height="35" />
+        </mxCell>
+        <mxCell id="15" value="+ virtual ~Sensor() = default" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="398" width="692" height="34" />
+        </mxCell>
+        <mxCell id="16" value="+ getId() const: const string&amp;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="432" width="692" height="35" />
+        </mxCell>
+        <mxCell id="17" value="+ getType() const: const string&amp;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="467" width="692" height="35" />
+        </mxCell>
+        <mxCell id="18" value="+ virtual read(robot: const Robot&amp;) const: SensorReading = 0" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="502" width="692" height="34" />
+        </mxCell>
+        <mxCell id="19" value="+ setId(newId: const string&amp;): bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="536" width="692" height="35" />
+        </mxCell>
+        <mxCell id="20" value="+ setType(newType: const string&amp;): bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="571" width="692" height="35" />
+        </mxCell>
+        <mxCell id="21" value="+ operator==(other: const Sensor&amp;) const: bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="606" width="692" height="35" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="mars-page-7" name="SensorReading">
+    <mxGraphModel dx="1378" dy="952" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1378" pageHeight="980" background="#F7F9FC" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="group;connectable=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="31" y="31" width="1315" height="918" />
+        </mxCell>
+        <mxCell id="3" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#607B91;strokeWidth=2;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="0" y="0" width="1315" height="917" />
+        </mxCell>
+        <mxCell id="4" value="SensorReading" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=43;fontColor=#193042;fillColor=#DDE9F3;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="1" width="1313" height="79" />
+        </mxCell>
+        <mxCell id="5" value="SensorReading.h" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=18;fontColor=#193042;fillColor=#DDE9F3;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="80" width="1313" height="42" />
+        </mxCell>
+        <mxCell id="6" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="123" width="1313" height="1" />
+        </mxCell>
+        <mxCell id="7" value="Private members" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="124" width="1313" height="42" />
+        </mxCell>
+        <mxCell id="8" value="- robotId: string" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="168" width="1313" height="35" />
+        </mxCell>
+        <mxCell id="9" value="- sensorId: string" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="203" width="1313" height="34" />
+        </mxCell>
+        <mxCell id="10" value="- type: string" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="237" width="1313" height="35" />
+        </mxCell>
+        <mxCell id="11" value="- firstValue: double" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="272" width="1313" height="35" />
+        </mxCell>
+        <mxCell id="12" value="- secondValue: double" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="307" width="1313" height="35" />
+        </mxCell>
+        <mxCell id="13" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="353" width="1313" height="1" />
+        </mxCell>
+        <mxCell id="14" value="Public members" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="354" width="1313" height="41" />
+        </mxCell>
+        <mxCell id="15" value="+ SensorReading(robotId: const string&amp;, sensorId: const string&amp;, type: const string&amp;, firstValue: const double, secondValue: const double = 0)" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="398" width="1313" height="34" />
+        </mxCell>
+        <mxCell id="16" value="+ SensorReading(other: const SensorReading&amp;) = default" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="432" width="1313" height="35" />
+        </mxCell>
+        <mxCell id="17" value="+ getRobotId() const: const string&amp;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="467" width="1313" height="35" />
+        </mxCell>
+        <mxCell id="18" value="+ getSensorId() const: const string&amp;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="502" width="1313" height="34" />
+        </mxCell>
+        <mxCell id="19" value="+ getType() const: const string&amp;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="536" width="1313" height="35" />
+        </mxCell>
+        <mxCell id="20" value="+ getFirstValue() const: double" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="571" width="1313" height="35" />
+        </mxCell>
+        <mxCell id="21" value="+ getSecondValue() const: double" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="606" width="1313" height="35" />
+        </mxCell>
+        <mxCell id="22" value="+ setRobotId(id: const string&amp;): bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="641" width="1313" height="34" />
+        </mxCell>
+        <mxCell id="23" value="+ setSensorId(id: const string&amp;): bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="675" width="1313" height="35" />
+        </mxCell>
+        <mxCell id="24" value="+ setType(newType: const string&amp;): bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="710" width="1313" height="35" />
+        </mxCell>
+        <mxCell id="25" value="+ setFirstValue(value: const double): bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="745" width="1313" height="35" />
+        </mxCell>
+        <mxCell id="26" value="+ setSecondValue(value: const double): bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="780" width="1313" height="34" />
+        </mxCell>
+        <mxCell id="27" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="825" width="1313" height="2" />
+        </mxCell>
+        <mxCell id="28" value="Non-member stream operator declared as a friend" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="827" width="1313" height="41" />
+        </mxCell>
+        <mxCell id="29" value="«friend» operator&lt;&lt;(output: ostream&amp;, reading: const SensorReading&amp;): ostream&amp;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="870" width="1313" height="35" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="mars-page-8" name="Mission">
+    <mxGraphModel dx="1483" dy="948" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1204" pageHeight="1154" background="#F7F9FC" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="group;connectable=1;fillColor=#d5e8d4;strokeColor=#82b366;rounded=0;" value="" vertex="1">
+          <mxGeometry height="1091" width="1142" x="31" y="31" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="2" style="rounded=0;fillColor=#FFFFFF;strokeColor=#607B91;strokeWidth=2;connectable=0;" value="" vertex="1">
+          <mxGeometry height="1091" width="1141" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=43;fontColor=#193042;fillColor=#DDE9F3;fontStyle=1;" value="Mission" vertex="1">
+          <mxGeometry height="79" width="1139" x="1" y="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=18;fontColor=#193042;fillColor=#DDE9F3;fontStyle=0;" value="Mission.h  |  Abstract class" vertex="1">
+          <mxGeometry height="42" width="1139" x="1" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="2" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1139" x="1" y="123" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" value="Private members" vertex="1">
+          <mxGeometry height="42" width="1139" x="1" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="- id: string" vertex="1">
+          <mxGeometry height="35" width="1139" x="1" y="168" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="- robotId: string" vertex="1">
+          <mxGeometry height="34" width="1139" x="1" y="203" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="- x: int" vertex="1">
+          <mxGeometry height="35" width="1139" x="1" y="237" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="- y: int" vertex="1">
+          <mxGeometry height="35" width="1139" x="1" y="272" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="- status: MissionStatus" vertex="1">
+          <mxGeometry height="35" width="1139" x="1" y="307" as="geometry" />
+        </mxCell>
+        <mxCell id="13" parent="2" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1139" x="1" y="353" as="geometry" />
+        </mxCell>
+        <mxCell id="14" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" value="Public members" vertex="1">
+          <mxGeometry height="41" width="1139" x="1" y="354" as="geometry" />
+        </mxCell>
+        <mxCell id="15" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ Mission(missionId: const string&amp;, assignedRobotId: const string&amp;, targetX: const int, targetY: const int)" vertex="1">
+          <mxGeometry height="34" width="1139" x="1" y="398" as="geometry" />
+        </mxCell>
+        <mxCell id="16" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ Mission(other: const Mission&amp;) = default" vertex="1">
+          <mxGeometry height="35" width="1139" x="1" y="432" as="geometry" />
+        </mxCell>
+        <mxCell id="17" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ virtual ~Mission() = default" vertex="1">
+          <mxGeometry height="35" width="1139" x="1" y="467" as="geometry" />
+        </mxCell>
+        <mxCell id="18" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ getId() const: const string&amp;" vertex="1">
+          <mxGeometry height="34" width="1139" x="1" y="502" as="geometry" />
+        </mxCell>
+        <mxCell id="19" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ getRobotId() const: const string&amp;" vertex="1">
+          <mxGeometry height="35" width="1139" x="1" y="536" as="geometry" />
+        </mxCell>
+        <mxCell id="20" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ getTargetX() const: int" vertex="1">
+          <mxGeometry height="35" width="1139" x="1" y="571" as="geometry" />
+        </mxCell>
+        <mxCell id="21" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ getTargetY() const: int" vertex="1">
+          <mxGeometry height="35" width="1139" x="1" y="606" as="geometry" />
+        </mxCell>
+        <mxCell id="22" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ getStatus() const: MissionStatus" vertex="1">
+          <mxGeometry height="34" width="1139" x="1" y="641" as="geometry" />
+        </mxCell>
+        <mxCell id="23" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ getStatusText() const: string" vertex="1">
+          <mxGeometry height="35" width="1139" x="1" y="675" as="geometry" />
+        </mxCell>
+        <mxCell id="24" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ setStatus(newStatus: const MissionStatus): void" vertex="1">
+          <mxGeometry height="35" width="1139" x="1" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="25" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ operator==(other: const Mission&amp;) const: bool" vertex="1">
+          <mxGeometry height="35" width="1139" x="1" y="745" as="geometry" />
+        </mxCell>
+        <mxCell id="26" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ virtual getType() const: string = 0" vertex="1">
+          <mxGeometry height="34" width="1139" x="1" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="27" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ virtual run(robot: Robot&amp;, sensors: const vector&lt;const Sensor*&gt;&amp;, readings: vector&lt;SensorReading&gt;&amp;) const: bool = 0" vertex="1">
+          <mxGeometry height="35" width="1139" x="1" y="814" as="geometry" />
+        </mxCell>
+        <mxCell id="28" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ setId(newId: const string&amp;): bool" vertex="1">
+          <mxGeometry height="35" width="1139" x="1" y="849" as="geometry" />
+        </mxCell>
+        <mxCell id="29" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ setRobotId(newRobotId: const string&amp;): bool" vertex="1">
+          <mxGeometry height="34" width="1139" x="1" y="884" as="geometry" />
+        </mxCell>
+        <mxCell id="30" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ setTargetX(newX: const int): void" vertex="1">
+          <mxGeometry height="35" width="1139" x="1" y="918" as="geometry" />
+        </mxCell>
+        <mxCell id="31" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ setTargetY(newY: const int): void" vertex="1">
+          <mxGeometry height="35" width="1139" x="1" y="953" as="geometry" />
+        </mxCell>
+        <mxCell id="32" parent="2" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1139" x="1" y="999" as="geometry" />
+        </mxCell>
+        <mxCell id="33" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" value="Non-member stream operator" vertex="1">
+          <mxGeometry height="42" width="1139" x="1" y="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="34" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="«free» operator&lt;&lt;(output: ostream&amp;, mission: const Mission&amp;): ostream&amp;" vertex="1">
+          <mxGeometry height="35" width="1139" x="1" y="1044" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="mars-page-9" name="MissionQueue&lt;T&gt;">
+    <mxGraphModel dx="757" dy="952" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="757" pageHeight="716" background="#F7F9FC" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="group;connectable=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="31" y="31" width="695" height="653" />
+        </mxCell>
+        <mxCell id="3" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#607B91;strokeWidth=2;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="0" y="0" width="694" height="653" />
+        </mxCell>
+        <mxCell id="4" value="MissionQueue&lt;T&gt;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=43;fontColor=#193042;fillColor=#DDE9F3;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="1" width="692" height="79" />
+        </mxCell>
+        <mxCell id="5" value="MissionQueue.h  |  Class template" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=18;fontColor=#193042;fillColor=#DDE9F3;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="80" width="692" height="42" />
+        </mxCell>
+        <mxCell id="6" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="123" width="692" height="1" />
+        </mxCell>
+        <mxCell id="7" value="Private members" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="124" width="692" height="42" />
+        </mxCell>
+        <mxCell id="8" value="- items: LinkedList&lt;T&gt;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="168" width="692" height="35" />
+        </mxCell>
+        <mxCell id="9" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="214" width="692" height="1" />
+        </mxCell>
+        <mxCell id="10" value="Public members" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="215" width="692" height="41" />
+        </mxCell>
+        <mxCell id="11" value="+ MissionQueue() = default" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="259" width="692" height="34" />
+        </mxCell>
+        <mxCell id="12" value="+ MissionQueue(other: const MissionQueue&lt;T&gt;&amp;) = default" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="293" width="692" height="35" />
+        </mxCell>
+        <mxCell id="13" value="+ enqueue(item: const T&amp;): void" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="328" width="692" height="35" />
+        </mxCell>
+        <mxCell id="14" value="+ dequeue(item: T&amp;): bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="363" width="692" height="35" />
+        </mxCell>
+        <mxCell id="15" value="+ front() const: const T*" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="398" width="692" height="34" />
+        </mxCell>
+        <mxCell id="16" value="+ removeNext(): bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="432" width="692" height="35" />
+        </mxCell>
+        <mxCell id="17" value="+ cancel(item: const T&amp;): bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="467" width="692" height="35" />
+        </mxCell>
+        <mxCell id="18" value="+ getItems() const: vector&lt;T&gt;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="502" width="692" height="34" />
+        </mxCell>
+        <mxCell id="19" value="+ setItems(values: const vector&lt;T&gt;&amp;): void" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="536" width="692" height="35" />
+        </mxCell>
+        <mxCell id="20" value="+ operator==(other: const MissionQueue&lt;T&gt;&amp;) const: bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="571" width="692" height="35" />
+        </mxCell>
+        <mxCell id="21" value="+ swapWith(other: MissionQueue&lt;T&gt;&amp;): void" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="606" width="692" height="35" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="mars-page-10" name="CommandStack&lt;T&gt;">
+    <mxGraphModel dx="757" dy="952" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="757" pageHeight="612" background="#F7F9FC" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="group;connectable=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="31" y="31" width="695" height="549" />
+        </mxCell>
+        <mxCell id="3" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#607B91;strokeWidth=2;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="0" y="0" width="694" height="549" />
+        </mxCell>
+        <mxCell id="4" value="CommandStack&lt;T&gt;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=43;fontColor=#193042;fillColor=#DDE9F3;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="1" width="692" height="79" />
+        </mxCell>
+        <mxCell id="5" value="CommandStack.h  |  Class template" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=18;fontColor=#193042;fillColor=#DDE9F3;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="80" width="692" height="42" />
+        </mxCell>
+        <mxCell id="6" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="123" width="692" height="1" />
+        </mxCell>
+        <mxCell id="7" value="Private members" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="124" width="692" height="42" />
+        </mxCell>
+        <mxCell id="8" value="- items: LinkedList&lt;T&gt;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="168" width="692" height="35" />
+        </mxCell>
+        <mxCell id="9" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="214" width="692" height="1" />
+        </mxCell>
+        <mxCell id="10" value="Public members" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="215" width="692" height="41" />
+        </mxCell>
+        <mxCell id="11" value="+ CommandStack() = default" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="259" width="692" height="34" />
+        </mxCell>
+        <mxCell id="12" value="+ CommandStack(other: const CommandStack&lt;T&gt;&amp;) = default" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="293" width="692" height="35" />
+        </mxCell>
+        <mxCell id="13" value="+ push(item: const T&amp;): void" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="328" width="692" height="35" />
+        </mxCell>
+        <mxCell id="14" value="+ top() const: const T*" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="363" width="692" height="35" />
+        </mxCell>
+        <mxCell id="15" value="+ pop(): bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="398" width="692" height="34" />
+        </mxCell>
+        <mxCell id="16" value="+ getItems() const: vector&lt;T&gt;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="432" width="692" height="35" />
+        </mxCell>
+        <mxCell id="17" value="+ setItems(values: const vector&lt;T&gt;&amp;): void" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="467" width="692" height="35" />
+        </mxCell>
+        <mxCell id="18" value="+ operator==(other: const CommandStack&lt;T&gt;&amp;) const: bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="502" width="692" height="34" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="mars-page-11" name="Sensor : DistanceSensor">
+    <mxGraphModel dx="757" dy="952" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="757" pageHeight="438" background="#F7F9FC" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="group;connectable=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="31" y="31" width="695" height="376" />
+        </mxCell>
+        <mxCell id="3" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#607B91;strokeWidth=2;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="0" y="0" width="694" height="375" />
+        </mxCell>
+        <mxCell id="4" value="Sensor : DistanceSensor" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=43;fontColor=#193042;fillColor=#DDE9F3;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="1" width="692" height="79" />
+        </mxCell>
+        <mxCell id="5" value="Sensor.h" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=18;fontColor=#193042;fillColor=#DDE9F3;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="80" width="692" height="42" />
+        </mxCell>
+        <mxCell id="6" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="123" width="692" height="1" />
+        </mxCell>
+        <mxCell id="7" value="Private members" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="124" width="692" height="42" />
+        </mxCell>
+        <mxCell id="8" value="- acceptsType(newType: const string&amp;) const override: bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="168" width="692" height="35" />
+        </mxCell>
+        <mxCell id="9" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="214" width="692" height="1" />
+        </mxCell>
+        <mxCell id="10" value="Public members" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="215" width="692" height="41" />
+        </mxCell>
+        <mxCell id="11" value="+ DistanceSensor(sensorId: const string&amp;)" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="259" width="692" height="34" />
+        </mxCell>
+        <mxCell id="12" value="+ DistanceSensor(other: const DistanceSensor&amp;) = default" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="293" width="692" height="35" />
+        </mxCell>
+        <mxCell id="13" value="+ read(robot: const Robot&amp;) const override: SensorReading" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="328" width="692" height="35" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="mars-page-12" name="Sensor : LocationSensor">
+    <mxGraphModel dx="757" dy="952" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="757" pageHeight="438" background="#F7F9FC" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="group;connectable=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="31" y="31" width="695" height="376" />
+        </mxCell>
+        <mxCell id="3" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#607B91;strokeWidth=2;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="0" y="0" width="694" height="375" />
+        </mxCell>
+        <mxCell id="4" value="Sensor : LocationSensor" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=43;fontColor=#193042;fillColor=#DDE9F3;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="1" width="692" height="79" />
+        </mxCell>
+        <mxCell id="5" value="Sensor.h" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=18;fontColor=#193042;fillColor=#DDE9F3;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="80" width="692" height="42" />
+        </mxCell>
+        <mxCell id="6" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="123" width="692" height="1" />
+        </mxCell>
+        <mxCell id="7" value="Private members" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="124" width="692" height="42" />
+        </mxCell>
+        <mxCell id="8" value="- acceptsType(newType: const string&amp;) const override: bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="168" width="692" height="35" />
+        </mxCell>
+        <mxCell id="9" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="214" width="692" height="1" />
+        </mxCell>
+        <mxCell id="10" value="Public members" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="215" width="692" height="41" />
+        </mxCell>
+        <mxCell id="11" value="+ LocationSensor(sensorId: const string&amp;)" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="259" width="692" height="34" />
+        </mxCell>
+        <mxCell id="12" value="+ LocationSensor(other: const LocationSensor&amp;) = default" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="293" width="692" height="35" />
+        </mxCell>
+        <mxCell id="13" value="+ read(robot: const Robot&amp;) const override: SensorReading" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="328" width="692" height="35" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="mars-page-13" name="Sensor : BatterySensor">
+    <mxGraphModel dx="757" dy="952" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="757" pageHeight="438" background="#F7F9FC" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="group;connectable=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="31" y="31" width="695" height="376" />
+        </mxCell>
+        <mxCell id="3" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#607B91;strokeWidth=2;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="0" y="0" width="694" height="375" />
+        </mxCell>
+        <mxCell id="4" value="Sensor : BatterySensor" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=43;fontColor=#193042;fillColor=#DDE9F3;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="1" width="692" height="79" />
+        </mxCell>
+        <mxCell id="5" value="Sensor.h" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=18;fontColor=#193042;fillColor=#DDE9F3;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="80" width="692" height="42" />
+        </mxCell>
+        <mxCell id="6" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="123" width="692" height="1" />
+        </mxCell>
+        <mxCell id="7" value="Private members" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="124" width="692" height="42" />
+        </mxCell>
+        <mxCell id="8" value="- acceptsType(newType: const string&amp;) const override: bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="168" width="692" height="35" />
+        </mxCell>
+        <mxCell id="9" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="214" width="692" height="1" />
+        </mxCell>
+        <mxCell id="10" value="Public members" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="215" width="692" height="41" />
+        </mxCell>
+        <mxCell id="11" value="+ BatterySensor(sensorId: const string&amp;)" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="259" width="692" height="34" />
+        </mxCell>
+        <mxCell id="12" value="+ BatterySensor(other: const BatterySensor&amp;) = default" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="293" width="692" height="35" />
+        </mxCell>
+        <mxCell id="13" value="+ read(robot: const Robot&amp;) const override: SensorReading" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="328" width="692" height="35" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="mars-page-14" name="Mission : SurveyMission">
+    <mxGraphModel dx="1186" dy="952" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1186" pageHeight="473" background="#F7F9FC" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="group;connectable=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="31" y="31" width="1124" height="410" />
+        </mxCell>
+        <mxCell id="3" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#607B91;strokeWidth=2;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="0" y="0" width="1123" height="410" />
+        </mxCell>
+        <mxCell id="4" value="Mission : SurveyMission" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=43;fontColor=#193042;fillColor=#DDE9F3;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="1" width="1121" height="79" />
+        </mxCell>
+        <mxCell id="5" value="Mission.h" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=18;fontColor=#193042;fillColor=#DDE9F3;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="80" width="1121" height="42" />
+        </mxCell>
+        <mxCell id="6" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="123" width="1121" height="1" />
+        </mxCell>
+        <mxCell id="7" value="Private members" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="124" width="1121" height="42" />
+        </mxCell>
+        <mxCell id="8" value="No private members declared in this class." style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="168" width="1121" height="35" />
+        </mxCell>
+        <mxCell id="9" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="214" width="1121" height="1" />
+        </mxCell>
+        <mxCell id="10" value="Public members" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="215" width="1121" height="41" />
+        </mxCell>
+        <mxCell id="11" value="+ SurveyMission(missionId: const string&amp;, robotId: const string&amp;, x: const int, y: const int)" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="259" width="1121" height="34" />
+        </mxCell>
+        <mxCell id="12" value="+ SurveyMission(other: const SurveyMission&amp;) = default" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="293" width="1121" height="35" />
+        </mxCell>
+        <mxCell id="13" value="+ getType() const override: string" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="328" width="1121" height="35" />
+        </mxCell>
+        <mxCell id="14" value="+ run(robot: Robot&amp;, sensors: const vector&lt;const Sensor*&gt;&amp;, readings: vector&lt;SensorReading&gt;&amp;) const override: bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="363" width="1121" height="35" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="mars-page-15" name="Mission : DeliveryMission">
+    <mxGraphModel dx="1186" dy="952" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1186" pageHeight="473" background="#F7F9FC" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="group;connectable=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="31" y="31" width="1124" height="410" />
+        </mxCell>
+        <mxCell id="3" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#607B91;strokeWidth=2;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="0" y="0" width="1123" height="410" />
+        </mxCell>
+        <mxCell id="4" value="Mission : DeliveryMission" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=43;fontColor=#193042;fillColor=#DDE9F3;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="1" width="1121" height="79" />
+        </mxCell>
+        <mxCell id="5" value="Mission.h" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=18;fontColor=#193042;fillColor=#DDE9F3;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="80" width="1121" height="42" />
+        </mxCell>
+        <mxCell id="6" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="123" width="1121" height="1" />
+        </mxCell>
+        <mxCell id="7" value="Private members" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="124" width="1121" height="42" />
+        </mxCell>
+        <mxCell id="8" value="No private members declared in this class." style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="168" width="1121" height="35" />
+        </mxCell>
+        <mxCell id="9" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="214" width="1121" height="1" />
+        </mxCell>
+        <mxCell id="10" value="Public members" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="215" width="1121" height="41" />
+        </mxCell>
+        <mxCell id="11" value="+ DeliveryMission(missionId: const string&amp;, robotId: const string&amp;, x: const int, y: const int)" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="259" width="1121" height="34" />
+        </mxCell>
+        <mxCell id="12" value="+ DeliveryMission(other: const DeliveryMission&amp;) = default" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="293" width="1121" height="35" />
+        </mxCell>
+        <mxCell id="13" value="+ getType() const override: string" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="328" width="1121" height="35" />
+        </mxCell>
+        <mxCell id="14" value="+ run(robot: Robot&amp;, sensors: const vector&lt;const Sensor*&gt;&amp;, readings: vector&lt;SensorReading&gt;&amp;) const override: bool" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="363" width="1121" height="35" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="mars-page-16" name="MissionStatus">
+    <mxGraphModel dx="757" dy="952" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="757" pageHeight="347" background="#F7F9FC" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="group;connectable=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="31" y="31" width="695" height="285" />
+        </mxCell>
+        <mxCell id="3" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#607B91;strokeWidth=2;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="0" y="0" width="694" height="284" />
+        </mxCell>
+        <mxCell id="4" value="MissionStatus" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=43;fontColor=#193042;fillColor=#DDE9F3;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="1" width="692" height="79" />
+        </mxCell>
+        <mxCell id="5" value="Mission.h  |  Scoped enumeration" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=18;fontColor=#193042;fillColor=#DDE9F3;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="80" width="692" height="42" />
+        </mxCell>
+        <mxCell id="6" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="123" width="692" height="1" />
+        </mxCell>
+        <mxCell id="7" value="Values" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="124" width="692" height="42" />
+        </mxCell>
+        <mxCell id="8" value="Scheduled" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="168" width="692" height="35" />
+        </mxCell>
+        <mxCell id="9" value="Completed" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="203" width="692" height="34" />
+        </mxCell>
+        <mxCell id="10" value="Canceled" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="237" width="692" height="35" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="mars-page-17" name="LinkedList&lt;T&gt;">
+    <mxGraphModel dx="1459" dy="933" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="757" pageHeight="959" background="#F7F9FC" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="group;connectable=1;" value="" vertex="1">
+          <mxGeometry height="896" width="695" x="31" y="31" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="2" style="rounded=0;fillColor=#FFFFFF;strokeColor=#607B91;strokeWidth=2;connectable=0;" value="" vertex="1">
+          <mxGeometry height="896" width="694" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=43;fontColor=#193042;fillColor=#DDE9F3;fontStyle=1;" value="LinkedList&lt;T&gt;" vertex="1">
+          <mxGeometry height="79" width="692" x="1" y="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=18;fontColor=#193042;fillColor=#DDE9F3;fontStyle=0;" value="LinkedList.h  |  Class template" vertex="1">
+          <mxGeometry height="42" width="692" x="1" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="2" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" value="" vertex="1">
+          <mxGeometry height="1" width="692" x="1" y="123" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" value="Private members" vertex="1">
+          <mxGeometry height="42" width="692" x="1" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="- firstPtr: Node*" vertex="1">
+          <mxGeometry height="35" width="692" x="1" y="168" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="- lastPtr: Node*" vertex="1">
+          <mxGeometry height="34" width="692" x="1" y="203" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="- getFirstPtr() const: const Node*" vertex="1">
+          <mxGeometry height="35" width="692" x="1" y="237" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="- getLastPtr() const: const Node*" vertex="1">
+          <mxGeometry height="35" width="692" x="1" y="272" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="- setFirstPtr(nodePtr: Node* const): void" vertex="1">
+          <mxGeometry height="35" width="692" x="1" y="307" as="geometry" />
+        </mxCell>
+        <mxCell id="13" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="- setLastPtr(nodePtr: Node* const): void" vertex="1">
+          <mxGeometry height="34" width="692" x="1" y="342" as="geometry" />
+        </mxCell>
+        <mxCell id="14" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="- clear(): void" vertex="1">
+          <mxGeometry height="35" width="692" x="1" y="376" as="geometry" />
+        </mxCell>
+        <mxCell id="15" parent="2" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" value="" vertex="1">
+          <mxGeometry height="1" width="692" x="1" y="422" as="geometry" />
+        </mxCell>
+        <mxCell id="16" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" value="Public members" vertex="1">
+          <mxGeometry height="42" width="692" x="1" y="423" as="geometry" />
+        </mxCell>
+        <mxCell id="17" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ LinkedList()" vertex="1">
+          <mxGeometry height="35" width="692" x="1" y="467" as="geometry" />
+        </mxCell>
+        <mxCell id="18" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ LinkedList(other: const LinkedList&lt;T&gt;&amp;)" vertex="1">
+          <mxGeometry height="34" width="692" x="1" y="502" as="geometry" />
+        </mxCell>
+        <mxCell id="19" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ operator=(other: const LinkedList&lt;T&gt;&amp;): LinkedList&lt;T&gt;&amp;" vertex="1">
+          <mxGeometry height="35" width="692" x="1" y="536" as="geometry" />
+        </mxCell>
+        <mxCell id="20" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ ~LinkedList()" vertex="1">
+          <mxGeometry height="35" width="692" x="1" y="571" as="geometry" />
+        </mxCell>
+        <mxCell id="21" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ insertFront(value: const T&amp;): void" vertex="1">
+          <mxGeometry height="35" width="692" x="1" y="606" as="geometry" />
+        </mxCell>
+        <mxCell id="22" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ insertBack(value: const T&amp;): void" vertex="1">
+          <mxGeometry height="34" width="692" x="1" y="641" as="geometry" />
+        </mxCell>
+        <mxCell id="23" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ front() const: const T*" vertex="1">
+          <mxGeometry height="35" width="692" x="1" y="675" as="geometry" />
+        </mxCell>
+        <mxCell id="24" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ removeFront(): bool" vertex="1">
+          <mxGeometry height="35" width="692" x="1" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="25" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ remove(value: const T&amp;): bool" vertex="1">
+          <mxGeometry height="35" width="692" x="1" y="745" as="geometry" />
+        </mxCell>
+        <mxCell id="26" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ getItems() const: vector&lt;T&gt;" vertex="1">
+          <mxGeometry height="34" width="692" x="1" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="27" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ swapNodes(other: LinkedList&lt;T&gt;&amp;): void" vertex="1">
+          <mxGeometry height="35" width="692" x="1" y="814" as="geometry" />
+        </mxCell>
+        <mxCell id="28" parent="2" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" value="+ operator==(other: const LinkedList&lt;T&gt;&amp;) const: bool" vertex="1">
+          <mxGeometry height="35" width="692" x="1" y="849" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="mars-page-18" name="LinkedList&lt;T&gt;::Node">
+    <mxGraphModel dx="757" dy="952" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="757" pageHeight="542" background="#F7F9FC" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="group;connectable=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="31" y="31" width="695" height="480" />
+        </mxCell>
+        <mxCell id="3" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#607B91;strokeWidth=2;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="0" y="0" width="694" height="479" />
+        </mxCell>
+        <mxCell id="4" value="LinkedList&lt;T&gt;::Node" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=43;fontColor=#193042;fillColor=#DDE9F3;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="1" width="692" height="79" />
+        </mxCell>
+        <mxCell id="5" value="LinkedList.h  |  Private nested class" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=center;spacingLeft=0;fontSize=18;fontColor=#193042;fillColor=#DDE9F3;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="80" width="692" height="42" />
+        </mxCell>
+        <mxCell id="6" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="123" width="692" height="1" />
+        </mxCell>
+        <mxCell id="7" value="Private members" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="124" width="692" height="42" />
+        </mxCell>
+        <mxCell id="8" value="- value: T" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="168" width="692" height="35" />
+        </mxCell>
+        <mxCell id="9" value="- nextPtr: Node*" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="203" width="692" height="34" />
+        </mxCell>
+        <mxCell id="10" value="" style="rounded=0;fillColor=#607B91;strokeColor=none;connectable=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="249" width="692" height="1" />
+        </mxCell>
+        <mxCell id="11" value="Public members" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=23;fontColor=#193042;fillColor=#E3EFEA;fontStyle=1;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="250" width="692" height="41" />
+        </mxCell>
+        <mxCell id="12" value="+ Node(item: const T&amp;)" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="293" width="692" height="35" />
+        </mxCell>
+        <mxCell id="13" value="+ getValue() const: const T&amp;" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="328" width="692" height="35" />
+        </mxCell>
+        <mxCell id="14" value="+ getNextPtr() const: Node*" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="363" width="692" height="35" />
+        </mxCell>
+        <mxCell id="15" value="+ setValue(newValue: const T&amp;): void" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="398" width="692" height="34" />
+        </mxCell>
+        <mxCell id="16" value="+ setNextPtr(newNextPtr: Node* const): void" style="rounded=0;whiteSpace=nowrap;html=0;overflow=visible;verticalAlign=middle;fontFamily=Times New Roman;strokeColor=none;connectable=0;align=left;spacingLeft=17;fontSize=21;fontColor=#193042;fillColor=#FFFFFF;fontStyle=0;" vertex="1" parent="2">
+          <mxGeometry as="geometry" x="1" y="432" width="692" height="35" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
