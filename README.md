@@ -4,7 +4,7 @@
 
 **Concordia University Chicago | Faculty advisor: Dr. Victor Govindaswamy**
 
-Akashkumar Dilipbhai Patel | CSC-3422 / CSC-6021 Data Structures II
+Akashkumar Dilipbhai Patel 
 
 A C++ robotics management system featuring advanced object-oriented programming, custom data structures, mission scheduling, sensor management, UML design, data persistence, and performance benchmarking.
 
