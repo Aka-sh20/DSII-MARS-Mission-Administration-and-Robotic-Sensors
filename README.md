@@ -1,4 +1,4 @@
-# MARS — Mission Administration and Robotic Sensors
+# Design and Implementation of MARS: A C++ Mission Administration and Robotic Sensor System Using Advanced OOP and Data Structures
 
 ![Language](https://img.shields.io/badge/Language-C%2B%2B-blue) ![Platform](https://img.shields.io/badge/Platform-Ubuntu-orange)
 
@@ -6,7 +6,7 @@
 
 Akashkumar Dilipbhai Patel | CSC-3422 / CSC-6021 Data Structures II
 
-A C++ console simulation for managing lab robots, sensors, missions, and manual moves. All sample records are synthetic.
+A C++ robotics management system featuring advanced object-oriented programming, custom data structures, mission scheduling, sensor management, UML design, data persistence, and performance benchmarking.
 
 ## Build and run
 
